@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swindon Area Guides — All Clear Solutions</title>
+<meta name="description" content="Local area guides for Swindon, Highworth, Wroughton, Wootton Bassett, Cricklade, Purton, Stratton St Margaret, Shrivenham, Marlborough and Chippenham. Property clearance and waste management across Swindon and Wiltshire.">
+<link rel="canonical" href="https://allclearsolutions.uk/area-guides">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#085041;--green-mid:#0a6652;--green-light:#e1f5ee;--grey:#4a4a4a;--grey-light:#f5f5f3;--grey-mid:#777;--white:#ffffff;--cream:#faf9f7;--border:#d8d4cc;--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'DM Sans',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-sans);background:var(--cream);color:var(--grey);font-size:16px;line-height:1.7;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,249,247,0.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:68px;}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-brand{display:flex;flex-direction:column;}
+.nav-brand-name{font-family:var(--font-serif);font-size:15px;font-weight:600;color:var(--green);letter-spacing:0.12em;text-transform:uppercase;}
+.nav-brand-tag{font-size:9px;color:#aaa;letter-spacing:0.18em;text-transform:uppercase;}
+.nav-links{display:flex;align-items:center;gap:28px;}
+.nav-links a{text-decoration:none;color:var(--grey);font-size:13px;letter-spacing:0.04em;transition:color 0.2s;}
+.nav-links a:hover{color:var(--green);}
+.nav-cta{background:var(--green);color:white!important;padding:10px 20px;border-radius:2px;font-size:12px!important;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;}
+.nav-cta:hover{background:var(--green-mid)!important;}
+
+/* AREA NAV SIDEBAR */
+.page-layout{display:grid;grid-template-columns:220px 1fr;gap:0;padding-top:68px;min-height:100vh;}
+.sidebar{position:sticky;top:68px;height:calc(100vh - 68px);overflow-y:auto;background:var(--white);border-right:1px solid var(--border);padding:32px 0;}
+.sidebar-label{font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:var(--grey-mid);padding:0 24px;margin-bottom:14px;}
+.sidebar-link{display:block;padding:10px 24px;font-size:13px;color:var(--grey);text-decoration:none;border-left:2px solid transparent;transition:all 0.2s;}
+.sidebar-link:hover{color:var(--green);border-left-color:var(--green);background:var(--green-light);}
+.sidebar-link.active{color:var(--green);border-left-color:var(--green);font-weight:500;background:var(--green-light);}
+.sidebar-back{display:block;padding:10px 24px;font-size:12px;color:var(--grey-mid);text-decoration:none;letter-spacing:0.06em;margin-bottom:20px;border-bottom:1px solid var(--border);padding-bottom:20px;}
+.sidebar-back:hover{color:var(--green);}
+
+/* MAIN CONTENT */
+.main-content{padding:0;}
+
+/* HERO STRIP */
+.page-hero{background:var(--green);padding:64px 10%;border-bottom:1px solid rgba(255,255,255,0.1);}
+.page-hero-label{font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:12px;}
+.page-hero-title{font-family:var(--font-serif);font-size:clamp(32px,4vw,52px);font-weight:600;color:white;line-height:1.1;margin-bottom:16px;}
+.page-hero-sub{font-size:15px;color:rgba(255,255,255,0.7);max-width:560px;font-weight:300;line-height:1.8;}
+
+/* AREA JUMP NAV */
+.area-jump{background:var(--green);padding:0 10%;display:flex;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,0.1);}
+.area-jump a{font-size:11px;color:rgba(255,255,255,0.75);letter-spacing:0.14em;text-transform:uppercase;padding:14px 16px;border-right:1px solid rgba(255,255,255,0.15);text-decoration:none;transition:color 0.2s;white-space:nowrap;}
+.area-jump a:hover{color:white;}
+.area-jump a:last-child{border-right:none;}
+
+/* AREA SECTIONS */
+.area-section{padding:80px 10%;border-bottom:1px solid var(--border);}
+.area-section:last-child{border-bottom:none;}
+.area-context{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--green);margin-bottom:10px;}
+.area-title{font-family:var(--font-serif);font-size:clamp(36px,5vw,60px);font-weight:600;color:var(--green);line-height:1.05;margin-bottom:8px;}
+.area-subtitle{font-size:16px;color:var(--grey-mid);font-style:italic;margin-bottom:36px;font-weight:300;}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+.area-stats{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:36px;}
+.area-stat{background:var(--green);padding:22px 20px;}
+.area-stat-num{font-family:var(--font-serif);font-size:32px;color:white;font-weight:400;line-height:1;margin-bottom:6px;}
+.area-stat-label{font-size:10px;color:rgba(255,255,255,0.6);letter-spacing:0.12em;text-transform:uppercase;}
+.area-body{font-size:15px;color:var(--grey);line-height:1.8;font-weight:300;margin-bottom:24px;}
+.area-history-label{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--green);margin-bottom:10px;font-weight:500;}
+.area-history{font-size:14px;color:var(--grey-mid);line-height:1.8;font-weight:300;}
+
+/* LANDMARKS */
+.landmarks{display:flex;flex-direction:column;gap:14px;margin-top:32px;}
+.landmark{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--border);background:var(--white);}
+.landmark-icon{font-size:20px;flex-shrink:0;margin-top:2px;}
+.landmark-title{font-size:14px;font-weight:500;color:var(--green);margin-bottom:4px;}
+.landmark-desc{font-size:13px;color:var(--grey-mid);line-height:1.6;}
+
+/* NEIGHBOURHOODS */
+.neighbourhoods{background:var(--green-light);border:1px solid var(--green);padding:20px 24px;margin-top:24px;}
+.nbhd-label{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--green);margin-bottom:8px;font-weight:500;}
+.nbhd-text{font-size:13px;color:var(--grey);line-height:1.8;}
+
+/* CTA BOX */
+.area-cta{background:var(--green);padding:28px 32px;margin-top:24px;}
+.area-cta-title{font-family:var(--font-serif);font-size:22px;color:white;font-weight:600;margin-bottom:8px;}
+.area-cta-sub{font-size:13px;color:rgba(255,255,255,0.75);margin-bottom:20px;line-height:1.6;}
+.btn-white{display:inline-flex;align-items:center;gap:8px;background:white;color:var(--green);padding:12px 24px;border:none;border-radius:2px;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;cursor:pointer;text-decoration:none;transition:all 0.2s;}
+.btn-white:hover{background:var(--green-light);}
+
+/* SERVICES LIST */
+.services-list{display:flex;flex-direction:column;gap:8px;margin-top:20px;}
+.services-list-item{font-size:13px;color:rgba(255,255,255,0.8);display:flex;align-items:center;gap:10px;}
+
+/* LOCAL LINKS */
+.local-links{display:flex;flex-direction:column;gap:8px;margin-top:24px;}
+.local-link{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border:1px solid var(--border);text-decoration:none;background:var(--white);transition:border-color 0.2s;}
+.local-link:hover{border-color:var(--green);}
+.local-link-name{font-size:13px;font-weight:500;color:var(--green);}
+.local-link-label{font-size:11px;color:var(--grey-mid);}
+.local-link-arrow{font-size:11px;color:var(--grey-mid);}
+
+/* QUOTE MODAL */
+#quoteModal{display:none;position:fixed;inset:0;background:rgba(8,80,65,0.7);z-index:500;align-items:center;justify-content:center;padding:20px;}
+.form-label{display:block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--grey);margin-bottom:7px;font-weight:500;}
+.form-input,.form-select,.form-textarea{width:100%;padding:11px 14px;border:1px solid var(--border);background:var(--cream);font-family:var(--font-sans);font-size:14px;color:var(--grey);border-radius:2px;transition:border-color 0.2s;outline:none;appearance:none;}
+.form-input:focus,.form-select:focus{border-color:var(--green);background:white;}
+.form-submit{width:100%;padding:15px;background:var(--green);color:white;border:none;cursor:pointer;font-family:var(--font-sans);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;transition:background 0.2s;border-radius:2px;}
+.form-submit:hover{background:var(--green-mid);}
+
+/* FOOTER */
+footer{background:var(--green);padding:48px 10% 32px;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-copy{font-size:11px;color:rgba(255,255,255,0.3);}
+
+/* STICKY */
+.wa-sticky{position:fixed;bottom:28px;right:28px;z-index:200;background:var(--green);color:white;border:none;cursor:pointer;font-family:var(--font-sans);font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:14px 22px;border-radius:2px;box-shadow:0 4px 16px rgba(8,80,65,0.35);transition:all 0.2s;}
+.wa-sticky:hover{background:var(--green-mid);transform:translateY(-1px);}
+
+@media(max-width:900px){
+  .page-layout{grid-template-columns:1fr;}
+  .sidebar{display:none;}
+  .area-grid{grid-template-columns:1fr;gap:32px;}
+  .area-stats{grid-template-columns:1fr 1fr;}
+  .area-section{padding:48px 5%;}
+  .page-hero{padding:48px 5%;}
+  .area-jump{padding:0 5%;}
+  footer{padding:40px 5% 28px;}
+  .nav-links{display:none;}
+  .area-jump a{padding:12px 10px;font-size:10px;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-brand">
+      <span class="nav-brand-name">All Clear Solutions</span>
+      <span class="nav-brand-tag">Environmental Logistics &amp; Estate Handover</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html#services">Services</a>
+    <a href="index.html#booking">Book a Job</a>
+    <a href="index.html#compliance">Compliance</a>
+    <a href="index.html#agents">Estate Agents</a>
+    <a href="area-guides.html">Coverage</a>
+    <a href="#" onclick="openQuote('');return false;" class="nav-cta">Get a Price</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <p class="page-hero-label">Swindon &amp; Wiltshire, UK</p>
+  <h1 class="page-hero-title">Area guides</h1>
+  <p class="page-hero-sub">Local information, landmarks and clearance coverage for every area we serve across Swindon and Wiltshire.</p>
+</div>
+
+<div class="area-jump">
+  <a href="#swindon">Swindon</a>
+  <a href="#highworth">Highworth</a>
+  <a href="#wroughton">Wroughton</a>
+  <a href="#wootton-bassett">Wootton Bassett</a>
+  <a href="#cricklade">Cricklade</a>
+  <a href="#purton">Purton</a>
+  <a href="#stratton">Stratton St Margaret</a>
+  <a href="#shrivenham">Shrivenham</a>
+  <a href="#marlborough">Marlborough</a>
+  <a href="#chippenham">Chippenham</a>
+</div>
+
+<!-- ═══════════════════════════════════════════ SWINDON -->
+<div id="swindon" class="area-section">
+  <p class="area-context">Swindon Borough, Wiltshire</p>
+  <h2 class="area-title">Swindon</h2>
+  <p class="area-subtitle">The railway town that became Wiltshire's largest urban centre</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">221,000</div><div class="area-stat-label">Population (2021 Census)</div></div>
+        <div class="area-stat"><div class="area-stat-num">230km²</div><div class="area-stat-label">Borough area</div></div>
+        <div class="area-stat"><div class="area-stat-num">1843</div><div class="area-stat-label">GWR works established</div></div>
+        <div class="area-stat"><div class="area-stat-num">M4 / A419</div><div class="area-stat-label">Major road connections</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Swindon's modern identity was shaped by the arrival of the Great Western Railway in 1843, when Isambard Kingdom Brunel chose the town as the location for the GWR locomotive works. The works grew to employ over 14,000 people and made Swindon one of the most important industrial towns in England. The Railway Village — built by the GWR to house its workers — is now a conservation area and one of the finest examples of Victorian planned industrial housing in the country.<br><br>Post-war expansion under government overspill programmes brought significant population growth through the 1950s–1980s. Swindon became home to major employers including Honda, Intel, Motorola, Nationwide and WHSmith. The town has continued growing — the New Eastern Villages development is one of the largest planned housing expansions in the South West.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">🚂</span>
+          <div>
+            <div class="landmark-title">STEAM — Museum of the Great Western Railway</div>
+            <p class="landmark-desc">Housed in the original GWR locomotive works, STEAM tells the story of the men and women who built and ran the Great Western Railway. Includes full-size locomotives and interactive exhibits in one of the finest railway museum buildings in England.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🏘️</span>
+          <div>
+            <div class="landmark-title">The Railway Village</div>
+            <p class="landmark-desc">A grid of stone-built terraced cottages constructed by the GWR between 1843 and 1853 to house railway workers. Now a designated conservation area. The Railway Village Museum offers guided tours of a restored Victorian worker's cottage.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🎨</span>
+          <div>
+            <div class="landmark-title">Swindon Museum &amp; Art Gallery</div>
+            <p class="landmark-desc">Home to one of the best collections of 20th-century British art outside London, including works by Paul Nash, Christopher Wood and the St Ives School. Free admission. Based in the Old Town.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🛍️</span>
+          <div>
+            <div class="landmark-title">The Designer Outlet</div>
+            <p class="landmark-desc">Built within the original GWR carriage works building, one of the UK's earliest designer outlet centres. The Victorian brick building is now Grade II listed — a striking example of adaptive heritage reuse.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Town centre · Old Town · Gorse Hill · Rodbourne · Penhill · Park South · Park North · Walcot · Covingham · Nythe · Liden · Eldene · Freshbrook · Toothill · Shaw · Haydon Wick · Abbey Meads · and all surrounding residential areas.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Swindon?</div>
+        <p class="area-cta-sub">We cover all of Swindon borough — town centre, Old Town and all residential zones. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Swindon')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+
+      <div class="local-links">
+        <a href="https://www.swindon.gov.uk" target="_blank" rel="noopener" class="local-link">
+          <div><div class="local-link-name">Swindon Borough Council</div><div class="local-link-label">Local authority</div></div><span class="local-link-arrow">↗</span>
+        </a>
+        <a href="https://www.steammuseum.org.uk" target="_blank" rel="noopener" class="local-link">
+          <div><div class="local-link-name">STEAM Museum</div><div class="local-link-label">GWR Railway Museum</div></div><span class="local-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ HIGHWORTH -->
+<div id="highworth" class="area-section" style="background:var(--white);">
+  <p class="area-context">Swindon Borough · North Wiltshire</p>
+  <h2 class="area-title">Highworth</h2>
+  <p class="area-subtitle">A hilltop market town with views across three counties</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~9,500</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">164m</div><div class="area-stat-label">Above sea level</div></div>
+        <div class="area-stat"><div class="area-stat-num">3</div><div class="area-stat-label">Counties visible from the hill</div></div>
+        <div class="area-stat"><div class="area-stat-num">Saxon</div><div class="area-stat-label">Origins of settlement</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Highworth sits on a prominent hill six miles north-east of Swindon, offering clear views across to the Cotswolds, the Vale of White Horse and the Marlborough Downs. It was a Saxon settlement before the Conquest and grew as a market town through the medieval period. The town centre retains much of its character — a compact high street of stone buildings surrounding St Michael's Church, one of the finest perpendicular churches in Wiltshire.<br><br>During the Civil War, Highworth was one of the last Royalist strongholds in Wiltshire, garrisoned by troops loyal to Charles I. Today it is a sought-after residential town for commuters to Swindon and further afield, with strong community ties and a lively independent high street.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">St Michael's Church</div>
+            <p class="landmark-desc">A large perpendicular Gothic church dominating the hilltop, with origins in the 13th century. Features a notable 15th-century tower and impressive interior stonework. One of the finest parish churches in north Wiltshire.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🏛️</span>
+          <div>
+            <div class="landmark-title">Highworth Town Hall</div>
+            <p class="landmark-desc">A Georgian building in the town centre dating to 1792, still in use as the town council offices. Part of a well-preserved high street streetscape that reflects Highworth's market town origins.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🌄</span>
+          <div>
+            <div class="landmark-title">Views from the Hill</div>
+            <p class="landmark-desc">On clear days the hilltop offers views across Oxfordshire, Gloucestershire and Wiltshire. The town is one of the highest points in the immediate Swindon area, making it a notable landmark in the surrounding landscape.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Highworth town · Hannington · Stanton Fitzwarren · Sevenhampton · surrounding villages and rural properties.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Highworth?</div>
+        <p class="area-cta-sub">We cover Highworth town and the surrounding villages. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Highworth')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+
+      <div class="local-links">
+        <a href="https://www.highworth.net" target="_blank" rel="noopener" class="local-link">
+          <div><div class="local-link-name">Highworth Town Council</div><div class="local-link-label">Local authority</div></div><span class="local-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ WROUGHTON -->
+<div id="wroughton" class="area-section">
+  <p class="area-context">Swindon Borough · South</p>
+  <h2 class="area-title">Wroughton</h2>
+  <p class="area-subtitle">A large village at the foot of the Marlborough Downs</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~8,000</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">Saxon</div><div class="area-stat-label">Origins</div></div>
+        <div class="area-stat"><div class="area-stat-num">1940</div><div class="area-stat-label">RAF Wroughton established</div></div>
+        <div class="area-stat"><div class="area-stat-num">A4361</div><div class="area-stat-label">Main road south</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Wroughton is a large village south of Swindon, sitting at the northern edge of the Marlborough Downs. Its name derives from the Old English meaning "farm on the River Ray." The village has Saxon origins and is mentioned in the Domesday Book. St John the Baptist and St Helen's Church dates largely from the 13th century and remains an important local landmark.<br><br>RAF Wroughton operated as a Royal Air Force station from 1940, later becoming a major military hospital and medical store. The Science Museum operated a large object storage facility on the former airfield site for many years. The village has grown significantly as a residential area for Swindon, with new housing developments adding to its population through the 1980s and 1990s.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">St John the Baptist &amp; St Helen's Church</div>
+            <p class="landmark-desc">A medieval parish church with origins in the 13th century, featuring a distinctive square tower. One of the most notable historic buildings in the southern Swindon area.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">✈️</span>
+          <div>
+            <div class="landmark-title">Former RAF Wroughton Airfield</div>
+            <p class="landmark-desc">Operational from 1940, the site served as RAF station, military hospital and Science Museum storage facility. Now subject to major redevelopment proposals for housing and employment use.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🌿</span>
+          <div>
+            <div class="landmark-title">Barbury Castle Country Park</div>
+            <p class="landmark-desc">An Iron Age hillfort on the Marlborough Downs, a short drive from Wroughton. Now a country park with sweeping downland views and popular walking routes along the Ridgeway National Trail.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Wroughton village · Overtown · Salthrop · Quidhampton · surrounding rural properties south of Swindon.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Wroughton?</div>
+        <p class="area-cta-sub">We cover Wroughton and the surrounding area. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Wroughton')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ WOOTTON BASSETT -->
+<div id="wootton-bassett" class="area-section" style="background:var(--white);">
+  <p class="area-context">Swindon Borough · West</p>
+  <h2 class="area-title">Royal Wootton Bassett</h2>
+  <p class="area-subtitle">The town that received the nation's fallen — granted Royal status in 2011</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~14,000</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">2011</div><div class="area-stat-label">Royal status granted</div></div>
+        <div class="area-stat"><div class="area-stat-num">13th C</div><div class="area-stat-label">Market town charter</div></div>
+        <div class="area-stat"><div class="area-stat-num">M4 J16</div><div class="area-stat-label">Motorway junction</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Royal Wootton Bassett is a small market town west of Swindon, granted its Royal prefix by Queen Elizabeth II in 2011 — the first town to receive the honour since Tunbridge Wells in 1909. The title recognised the town's spontaneous and deeply moving tradition of paying public respects to the repatriation convoys passing through its high street between 2007 and 2011, as the bodies of service personnel killed in Afghanistan and Iraq were driven from RAF Lyneham to Oxford.<br><br>The town has medieval origins — its market charter dates to the 13th century and the old Town Hall, built in 1700 and standing on stone pillars in the middle of the High Street, remains one of the most distinctive civic buildings in Wiltshire. The town is a popular residential location with strong motorway access via the M4.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">🏛️</span>
+          <div>
+            <div class="landmark-title">Town Hall (1700)</div>
+            <p class="landmark-desc">The iconic half-timbered Town Hall stands on stone pillars in the middle of the High Street — an unusual and striking piece of civic architecture. Now home to the Royal Wootton Bassett Town Museum and local council offices.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🎖️</span>
+          <div>
+            <div class="landmark-title">The Repatriation Memorial</div>
+            <p class="landmark-desc">A memorial to the 355 service personnel whose repatriation convoys passed through the High Street between 2007 and 2011, and to the townspeople who gathered to pay their respects — the act of community that led to the Royal designation.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">St Bartholomew &amp; All Saints Church</div>
+            <p class="landmark-desc">A large parish church with origins in the 13th century, featuring a distinctive 15th-century tower. Contains memorials connected to the town's military history and the repatriation years.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Royal Wootton Bassett town · Brinkworth · Lyneham · Tockenham · surrounding villages west of Swindon.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Wootton Bassett?</div>
+        <p class="area-cta-sub">We cover Royal Wootton Bassett and the surrounding area. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Royal Wootton Bassett')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+
+      <div class="local-links">
+        <a href="https://www.royalwoottonbassett.gov.uk" target="_blank" rel="noopener" class="local-link">
+          <div><div class="local-link-name">Royal Wootton Bassett Town Council</div><div class="local-link-label">Local authority</div></div><span class="local-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ CRICKLADE -->
+<div id="cricklade" class="area-section">
+  <p class="area-context">Swindon Borough · North</p>
+  <h2 class="area-title">Cricklade</h2>
+  <p class="area-subtitle">England's most inland town — on the upper reaches of the Thames</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~5,000</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">Anglo-Saxon</div><div class="area-stat-label">Fortified burh</div></div>
+        <div class="area-stat"><div class="area-stat-num">River Thames</div><div class="area-stat-label">Passes through the town</div></div>
+        <div class="area-stat"><div class="area-stat-num">NNR</div><div class="area-stat-label">North Meadow — National Nature Reserve</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Cricklade is a small historic town on the upper Thames, about ten miles north of Swindon. It is one of only a handful of Anglo-Saxon planned burhs — fortified towns — surviving in England, laid out by Alfred the Great in the late 9th century as part of his network of defences against Danish invasion. The street grid of the original Saxon town is still visible in the modern layout.<br><br>The River Thames passes through Cricklade, making it a popular destination for walkers and boaters. North Meadow, on the edge of town, is a National Nature Reserve and one of the finest surviving examples of ancient meadowland in England — famous in spring for its display of snake's-head fritillaries, one of the largest concentrations of the flower anywhere in the country.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">🌸</span>
+          <div>
+            <div class="landmark-title">North Meadow National Nature Reserve</div>
+            <p class="landmark-desc">Ancient hay meadow on the Thames floodplain, designated a National Nature Reserve. In spring it holds around 80% of Britain's wild snake's-head fritillary population — a spectacular display of purple and white chequered flowers. Free to visit.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">St Sampson's Church</div>
+            <p class="landmark-desc">A large and unusually grand parish church for a town of Cricklade's size, reflecting its medieval importance as a river crossing and market. The tower is a prominent landmark in the Thames Valley.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🚣</span>
+          <div>
+            <div class="landmark-title">The Upper Thames</div>
+            <p class="landmark-desc">Cricklade is the highest navigable point on the Thames and a popular start or finish point for river walks. The Thames Path National Trail passes through the town on its way from the source at Kemble to London.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Cricklade town · Latton · Cerney Wick · Ashton Keynes · surrounding villages north of Swindon.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Cricklade?</div>
+        <p class="area-cta-sub">We cover Cricklade and the surrounding villages. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Cricklade')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ PURTON -->
+<div id="purton" class="area-section" style="background:var(--white);">
+  <p class="area-context">Swindon Borough · North-West</p>
+  <h2 class="area-title">Purton</h2>
+  <p class="area-subtitle">A large village with one of Wiltshire's most unusual churches</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~4,000</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">Medieval</div><div class="area-stat-label">Village origins</div></div>
+        <div class="area-stat"><div class="area-stat-num">Unique</div><div class="area-stat-label">Church with two towers</div></div>
+        <div class="area-stat"><div class="area-stat-num">5 miles</div><div class="area-stat-label">North-west of Swindon</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Purton is a large village five miles north-west of Swindon. It is notable for St Mary's Church, which is one of only a handful of churches in England with both a central tower and a west tower — an unusual architectural feature that makes it a landmark visible across much of north Wiltshire. The village has a long agricultural history and grew as a residential community during the expansion of Swindon in the 20th century.<br><br>The Purton Hulks — visible from the bank of the Severn estuary at Purton in Gloucestershire (a different Purton) — are often confused with this village. Purton near Swindon is a distinct community with its own character, local facilities and strong community identity.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">St Mary's Church</div>
+            <p class="landmark-desc">One of very few churches in England with both a central crossing tower and a west tower — a rare medieval architectural survival. The church dates from the 12th century with later additions. The twin towers are visible across the surrounding countryside.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🌾</span>
+          <div>
+            <div class="landmark-title">Purton Village Centre</div>
+            <p class="landmark-desc">A village with a well-preserved centre, local pubs and community facilities. The village green and surrounding streets retain much of their character as a traditional Wiltshire settlement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Purton village · Restrop · Upper Widhill · Hook · Braydon · surrounding rural properties.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Purton?</div>
+        <p class="area-cta-sub">We cover Purton and the surrounding area. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Purton')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ STRATTON ST MARGARET -->
+<div id="stratton" class="area-section">
+  <p class="area-context">Swindon Borough · East</p>
+  <h2 class="area-title">Stratton St Margaret</h2>
+  <p class="area-subtitle">A large village adjoining Swindon's eastern edge</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~15,000</div><div class="area-stat-label">Population (parish)</div></div>
+        <div class="area-stat"><div class="area-stat-num">A419</div><div class="area-stat-label">Major road access</div></div>
+        <div class="area-stat"><div class="area-stat-num">Medieval</div><div class="area-stat-label">Village origins</div></div>
+        <div class="area-stat"><div class="area-stat-num">East Swindon</div><div class="area-stat-label">Location</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Stratton St Margaret is a large parish on the eastern fringe of Swindon, effectively contiguous with the town. Its name distinguishes it from other Strattons and refers to its dedication to St Margaret of Antioch. The area has grown substantially as part of Swindon's eastward expansion and includes several distinct residential communities and employment zones along the A419 corridor.<br><br>The parish includes parts of the original village — centred on the Church of St Margaret — as well as significant post-war housing estates and more recent developments. It is one of the most populous parishes in Swindon Borough outside the main town centre.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">Church of St Margaret</div>
+            <p class="landmark-desc">The medieval parish church from which the village takes its name, with origins in the 12th century. Set in the older part of the village, largely surrounded by later residential development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Stratton St Margaret · Covingham · Nythe · Liden · South Marston · surrounding eastern Swindon residential areas.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Stratton St Margaret?</div>
+        <p class="area-cta-sub">We cover Stratton St Margaret and the east Swindon area. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Stratton St Margaret')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ SHRIVENHAM -->
+<div id="shrivenham" class="area-section" style="background:var(--white);">
+  <p class="area-context">Vale of White Horse · South Oxfordshire border</p>
+  <h2 class="area-title">Shrivenham</h2>
+  <p class="area-subtitle">Home to the Defence Academy of the United Kingdom</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~3,500</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">1947</div><div class="area-stat-label">Military college established</div></div>
+        <div class="area-stat"><div class="area-stat-num">7 miles</div><div class="area-stat-label">South-west of Swindon</div></div>
+        <div class="area-stat"><div class="area-stat-num">Vale of White Horse</div><div class="area-stat-label">District</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Shrivenham is a village on the Vale of White Horse, close to the Wiltshire/Oxfordshire border and about seven miles south-west of Swindon. The village is perhaps best known as the location of Watchfield and the Defence Academy of the United Kingdom — a major military higher education establishment formerly known as the Royal Military College of Science.<br><br>The village itself has a pleasant character centred on the church of St Andrew and a traditional village high street. The surrounding area includes open farmland and is popular with walkers using the Ridgeway and local footpath networks. Shrivenham is well placed for Swindon commuters and has seen steady residential growth.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">🎖️</span>
+          <div>
+            <div class="landmark-title">Defence Academy of the United Kingdom</div>
+            <p class="landmark-desc">A major military higher education establishment on the edge of Shrivenham, providing postgraduate education to UK and international military officers. The campus includes historic buildings set in parkland grounds.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">⛪</span>
+          <div>
+            <div class="landmark-title">Church of St Andrew</div>
+            <p class="landmark-desc">A Norman parish church with later medieval additions. The oldest surviving building in Shrivenham, set in the centre of the village.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Shrivenham village · Watchfield · Bourton · Longcot · surrounding Vale of White Horse villages.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Shrivenham?</div>
+        <p class="area-cta-sub">We cover Shrivenham and the surrounding area. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Shrivenham')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ MARLBOROUGH -->
+<div id="marlborough" class="area-section">
+  <p class="area-context">Wiltshire · Marlborough Downs</p>
+  <h2 class="area-title">Marlborough</h2>
+  <p class="area-subtitle">One of England's widest High Streets — a Georgian market town on the Kennet</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~9,000</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">1204</div><div class="area-stat-label">Market charter granted</div></div>
+        <div class="area-stat"><div class="area-stat-num">Marlborough College</div><div class="area-stat-label">Founded 1843</div></div>
+        <div class="area-stat"><div class="area-stat-num">River Kennet</div><div class="area-stat-label">Source nearby</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Marlborough is a Georgian market town in east Wiltshire, set in a valley of the Marlborough Downs. It is known for one of the widest High Streets in England — a broad colonnaded street lined with independent shops, cafes and Georgian architecture. The town received its first market charter in 1204 and has operated a market continuously since.<br><br>Marlborough College, one of England's leading public schools, was founded in 1843 on the site of a former castle mound. The college grounds include Marlborough Mound — a prehistoric earthwork thought to be contemporary with Silbury Hill nearby. The town sits close to the Kennet and Avon Canal and the River Kennet, and is a gateway to Savernake Forest, one of the oldest forests in England.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">🏛️</span>
+          <div>
+            <div class="landmark-title">Marlborough High Street</div>
+            <p class="landmark-desc">One of the widest High Streets in England, with a continuous colonnaded arcade of Georgian and earlier buildings. A remarkably intact market town streetscape, largely unchanged in layout since the medieval period.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🌲</span>
+          <div>
+            <div class="landmark-title">Savernake Forest</div>
+            <p class="landmark-desc">A 4,500-acre ancient forest — one of the oldest in England — immediately south of Marlborough. The only privately owned forest in the country, managed by the Forestry Commission. Notable for its ancient pollard beeches and Grand Avenue.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🗿</span>
+          <div>
+            <div class="landmark-title">Silbury Hill &amp; Avebury (nearby)</div>
+            <p class="landmark-desc">Marlborough is the nearest town to both Silbury Hill — Europe's largest prehistoric man-made mound — and the Avebury stone circle complex, a UNESCO World Heritage Site.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Marlborough town · Mildenhall · Preshute · Ogbourne St George · Ogbourne St Andrew · surrounding villages on the Marlborough Downs.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Marlborough?</div>
+        <p class="area-cta-sub">We cover Marlborough and the surrounding downs villages. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Marlborough')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+
+      <div class="local-links">
+        <a href="https://www.marlboroughtowncouncil.gov.uk" target="_blank" rel="noopener" class="local-link">
+          <div><div class="local-link-name">Marlborough Town Council</div><div class="local-link-label">Local authority</div></div><span class="local-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ CHIPPENHAM -->
+<div id="chippenham" class="area-section" style="background:var(--white);">
+  <p class="area-context">Wiltshire · Chippenham District</p>
+  <h2 class="area-title">Chippenham</h2>
+  <p class="area-subtitle">A Saxon market town on the Avon — gateway to the Cotswolds</p>
+
+  <div class="area-grid">
+    <div>
+      <div class="area-stats">
+        <div class="area-stat"><div class="area-stat-num">~47,000</div><div class="area-stat-label">Population</div></div>
+        <div class="area-stat"><div class="area-stat-num">Saxon</div><div class="area-stat-label">King Alfred's hunting lodge</div></div>
+        <div class="area-stat"><div class="area-stat-num">1841</div><div class="area-stat-label">GWR arrived</div></div>
+        <div class="area-stat"><div class="area-stat-num">M4 J17</div><div class="area-stat-label">Motorway junction</div></div>
+      </div>
+
+      <p class="area-history-label">Character &amp; History</p>
+      <p class="area-history">Chippenham is a market town in west Wiltshire, 12 miles north-west of Swindon on the River Avon. It has Saxon origins — King Alfred the Great is said to have had a hunting lodge here, and the town is associated with the signing of the Peace of Chippenham in 878, which ended Danish advances into Wessex. The town received its market charter in 1554 and the market continues to operate today.<br><br>The arrival of the Great Western Railway in 1841 transformed Chippenham, which became an important junction on the main London–Bristol line. The town grew significantly as a result and remains a major transport hub for west Wiltshire. The new Chippenham by-pass and proximity to the M4 have made it an attractive location for distribution and employment.</p>
+
+      <div class="landmarks">
+        <div class="landmark">
+          <span class="landmark-icon">🏛️</span>
+          <div>
+            <div class="landmark-title">Chippenham Museum &amp; Heritage Centre</div>
+            <p class="landmark-desc">Housed in a building dating to the 15th century, with collections covering the town's Saxon origins, medieval history, the cheese trade and railway era. One of the best local history museums in Wiltshire.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🏰</span>
+          <div>
+            <div class="landmark-title">Lacock Abbey &amp; Village (nearby)</div>
+            <p class="landmark-desc">A National Trust property four miles south of Chippenham. Lacock Abbey is one of the best-preserved medieval nunneries in England; the village is almost entirely owned by the National Trust and has been used as a film and TV location for numerous period dramas.</p>
+          </div>
+        </div>
+        <div class="landmark">
+          <span class="landmark-icon">🚂</span>
+          <div>
+            <div class="landmark-title">Chippenham Railway Station</div>
+            <p class="landmark-desc">On the main GWR line to London Paddington and Bristol. The station building dates from Brunel's original 1841 construction and is a Grade II listed structure — a handsome example of early railway architecture.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="neighbourhoods">
+        <p class="nbhd-label">Areas ACS covers</p>
+        <p class="nbhd-text">Chippenham town · Calne · Corsham · Lacock · Sutton Benger · Christian Malford · surrounding north Wiltshire villages.</p>
+      </div>
+
+      <div class="area-cta">
+        <div class="area-cta-title">Need a clearance in Chippenham?</div>
+        <p class="area-cta-sub">We cover Chippenham and the surrounding north Wiltshire area. Get a price quickly.</p>
+        <button class="btn-white" onclick="openQuote('Chippenham')">Get a Price</button>
+        <div class="services-list">
+          <div class="services-list-item">🏡 House clearances</div>
+          <div class="services-list-item">🗑️ Rubbish removal</div>
+          <div class="services-list-item">🔩 Scrap metal removal</div>
+          <div class="services-list-item">🏗️ Commercial clearances</div>
+        </div>
+      </div>
+
+      <div class="local-links">
+        <a href="https://www.chippenham.gov.uk" target="_blank" rel="noopener" class="local-link">
+          <div><div class="local-link-name">Chippenham Town Council</div><div class="local-link-label">Local authority</div></div><span class="local-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 All Clear Solutions. Swindon, Wiltshire, UK. EA Registered Waste Carrier.</span>
+    <a href="index.html" style="font-size:13px;color:rgba(255,255,255,0.6);text-decoration:none;">← Back to main site</a>
+  </div>
+</footer>
+
+<button onclick="openQuote('')" class="wa-sticky">Get a Price</button>
+
+<!-- QUOTE MODAL -->
+<div id="quoteModal" style="display:none;position:fixed;inset:0;background:rgba(8,80,65,0.7);z-index:500;align-items:center;justify-content:center;padding:20px;">
+  <div style="background:var(--cream);max-width:480px;width:100%;padding:40px;position:relative;max-height:90vh;overflow-y:auto;">
+    <button onclick="closeQuote()" style="position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;cursor:pointer;color:var(--grey-mid);">✕</button>
+    <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--green);margin-bottom:8px;">Quick price enquiry</p>
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--green);margin-bottom:20px;" id="quoteModalTitle">Get a price</h3>
+    <form onsubmit="submitQuote(event)">
+      <div style="margin-bottom:14px;"><label class="form-label">Your name</label><input class="form-input" type="text" id="qName" required placeholder="First name"></div>
+      <div style="margin-bottom:14px;"><label class="form-label">Phone number</label><input class="form-input" type="tel" id="qPhone" required placeholder="Best number to reach you"></div>
+      <div style="margin-bottom:14px;"><label class="form-label">Area</label><input class="form-input" type="text" id="qTown" required placeholder="Town or postcode"></div>
+      <div style="margin-bottom:14px;">
+        <label class="form-label">Service needed</label>
+        <select class="form-select" id="qService" required>
+          <option value="">Select a service…</option>
+          <option>House clearance</option><option>Rubbish removal</option>
+          <option>Scrap metal removal</option><option>Commercial clearance</option>
+          <option>Not sure — want advice</option>
+        </select>
+      </div>
+      <div style="margin-bottom:20px;"><label class="form-label">Brief description</label><textarea class="form-input" id="qNotes" rows="3" style="resize:vertical;" placeholder="What needs clearing?"></textarea></div>
+      <button type="submit" class="form-submit">Send — We'll Get Back to You</button>
+      <p style="font-size:11px;color:var(--grey-mid);margin-top:10px;text-align:center;">No obligation. We send a price, you decide.</p>
+    </form>
+    <div id="quoteSuccess" style="display:none;background:var(--green-light);border:1px solid var(--green);padding:20px;text-align:center;margin-top:12px;">
+      <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--green);margin-bottom:6px;">Enquiry sent.</div>
+      <p style="font-size:13px;color:var(--grey);">We'll be in touch shortly.</p>
+      <button onclick="closeQuote()" style="margin-top:12px;background:var(--green);color:white;border:none;padding:8px 20px;cursor:pointer;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function openQuote(area){
+  document.getElementById('quoteModalTitle').textContent = area ? 'Get a price — '+area : 'Get a price';
+  if(area && document.getElementById('qTown')) document.getElementById('qTown').value = area;
+  document.getElementById('quoteModal').style.display='flex';
+  document.body.style.overflow='hidden';
+}
+function closeQuote(){
+  document.getElementById('quoteModal').style.display='none';
+  document.body.style.overflow='';
+}
+document.getElementById('quoteModal').addEventListener('click',function(e){if(e.target===this)closeQuote();});
+function submitQuote(e){
+  e.preventDefault();
+  document.querySelector('#quoteModal form').style.display='none';
+  document.getElementById('quoteSuccess').style.display='block';
+}
+
+// Sidebar active state on scroll
+var sections = document.querySelectorAll('.area-section');
+var links = document.querySelectorAll('.sidebar-link');
+window.addEventListener('scroll', function(){
+  var pos = window.scrollY + 120;
+  sections.forEach(function(s){
+    if(s.offsetTop <= pos && s.offsetTop + s.offsetHeight > pos){
+      links.forEach(function(l){ l.classList.remove('active'); });
+      var id = s.getAttribute('id');
+      var active = document.querySelector('.sidebar-link[href="#'+id+'"]');
+      if(active) active.classList.add('active');
+    }
+  });
+});
+</script>
+</body>
+</html>
