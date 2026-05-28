@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://allclearsolutions.uk/blog">
+<title>Advice & Compliance — All Clear Solutions Swindon</title>
+<meta name="description" content="UK waste law, property clearance advice and practical guidance for Swindon and Wiltshire property owners, landlords and estate agents. From All Clear Solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#085041;--green-mid:#0a6652;--green-light:#e1f5ee;--grey:#4a4a4a;--grey-mid:#777;--white:#ffffff;--cream:#faf9f7;--border:#d8d4cc;--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'DM Sans',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-sans);background:var(--cream);color:var(--grey);font-size:16px;line-height:1.7;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,249,247,0.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:68px;}
+.nav-brand-name{font-family:var(--font-serif);font-size:15px;font-weight:600;color:var(--green);letter-spacing:0.12em;text-transform:uppercase;}
+.nav-brand-tag{font-size:9px;color:#aaa;letter-spacing:0.18em;text-transform:uppercase;}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-logo img{height:40px;width:auto;}
+.nav-links{display:flex;align-items:center;gap:24px;}
+.nav-links a{text-decoration:none;color:var(--grey);font-size:13px;transition:color 0.2s;}
+.nav-links a:hover{color:var(--green);}
+.nav-cta{background:var(--green);color:white!important;padding:10px 20px;border-radius:2px;font-size:12px!important;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;}
+.blog-hero{background:var(--green);padding:100px 10% 64px;margin-top:68px;}
+.blog-hero-label{font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:12px;}
+.blog-hero-title{font-family:var(--font-serif);font-size:clamp(36px,5vw,58px);color:white;font-weight:600;line-height:1.1;margin-bottom:16px;}
+.blog-hero-sub{font-size:15px;color:rgba(255,255,255,0.7);max-width:520px;font-weight:300;line-height:1.8;}
+.blog-index{padding:64px 10%;}
+.blog-filter{display:flex;gap:0;margin-bottom:48px;border:1px solid var(--border);overflow:hidden;width:fit-content;}
+.filter-btn{background:none;border:none;border-right:1px solid var(--border);padding:10px 20px;font-family:var(--font-sans);font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey-mid);cursor:pointer;transition:all 0.2s;}
+.filter-btn:last-child{border-right:none;}
+.filter-btn.active,.filter-btn:hover{background:var(--green);color:white;}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+.blog-card{background:white;border:1px solid var(--border);cursor:pointer;transition:border-color 0.2s;}
+.blog-card:hover{border-color:var(--green);}
+.blog-card-tag{font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:10px 16px;border-bottom:1px solid var(--border);}
+.tag-risk{color:#085041;background:var(--green-light);}
+.tag-tips{color:#7a4f00;background:#fff8e1;}
+.tag-job{color:#1a3a5c;background:#e6f1fb;}
+.tag-law{color:#5c1a1a;background:#fce8e8;}
+.blog-card-body{padding:24px;}
+.blog-card-title{font-family:var(--font-serif);font-size:20px;color:var(--green);font-weight:600;line-height:1.25;margin-bottom:10px;}
+.blog-card-excerpt{font-size:13px;color:var(--grey-mid);line-height:1.6;margin-bottom:16px;}
+.blog-card-meta{font-size:11px;color:var(--grey-mid);letter-spacing:0.06em;}
+.blog-card-read{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--green);border-bottom:1px solid var(--green);padding-bottom:1px;}
+.blog-post{display:none;padding:80px 10% 64px;max-width:900px;margin:0 auto;}
+.blog-post.active{display:block;}
+.post-back{font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--green);cursor:pointer;margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;background:none;border:none;font-family:var(--font-sans);}
+.post-tag{display:inline-block;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 10px;margin-bottom:16px;}
+.post-title{font-family:var(--font-serif);font-size:clamp(32px,5vw,52px);color:var(--green);font-weight:600;line-height:1.1;margin-bottom:16px;}
+.post-meta{font-size:12px;color:var(--grey-mid);letter-spacing:0.06em;margin-bottom:40px;padding-bottom:24px;border-bottom:1px solid var(--border);}
+.post-body{font-size:16px;line-height:1.85;color:var(--grey);}
+.post-body p{margin-bottom:20px;}
+.post-body h2{font-family:var(--font-serif);font-size:26px;color:var(--green);font-weight:600;margin:36px 0 14px;}
+.post-body h3{font-size:16px;font-weight:500;color:var(--green);margin:24px 0 10px;}
+.post-body ul,.post-body ol{margin:0 0 20px 24px;}
+.post-body li{margin-bottom:8px;font-size:15px;color:var(--grey);}
+.post-body strong{font-weight:500;color:var(--green);}
+.post-body blockquote{border-left:3px solid var(--green);padding:16px 24px;background:var(--green-light);margin:24px 0;font-style:italic;color:var(--grey);}
+.risk-review-sig{background:var(--green);color:white;padding:20px 24px;margin-top:40px;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;}
+.post-cta{background:var(--cream);border:1px solid var(--border);padding:32px;margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
+.post-cta-text{font-family:var(--font-serif);font-size:22px;color:var(--green);}
+.post-cta-btn{background:var(--green);color:white;border:none;padding:14px 28px;font-family:var(--font-sans);font-size:12px;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;white-space:nowrap;}
+.wa-sticky{position:fixed;bottom:28px;right:28px;z-index:200;background:var(--green);color:white;border:none;padding:14px 22px;border-radius:2px;font-family:var(--font-sans);font-size:12px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;box-shadow:0 4px 16px rgba(8,80,65,0.35);cursor:pointer;transition:all 0.2s;}
+.wa-sticky:hover{background:var(--green-mid);}
+footer{background:var(--green);padding:40px 10%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+footer a{color:rgba(255,255,255,0.65);text-decoration:none;font-size:13px;}
+footer a:hover{color:white;}
+.footer-copy{font-size:11px;color:rgba(255,255,255,0.3);}
+@media(max-width:900px){
+  .blog-grid{grid-template-columns:1fr;}
+  .blog-index,.blog-post{padding:48px 5%;}
+  .blog-hero{padding:90px 5% 48px;}
+  .nav-links{display:none;}
+  .post-cta{flex-direction:column;}
+  footer{padding:40px 5%;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <img src="logo.jpeg" alt="All Clear Solutions" onerror="this.style.display='none'">
+    <div>
+      <div class="nav-brand-name">All Clear Solutions</div>
+      <div class="nav-brand-tag">Environmental Logistics &amp; Estate Handover</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html#services">Services</a>
+    <a href="area-guides.html">Area Guides</a>
+    <a href="index.html#agents">Estate Agents</a>
+    <a href="index.html#booking" class="nav-cta">Get a Price</a>
+  </div>
+</nav>
+
+<div class="blog-hero" id="blogIndex">
+  <p class="blog-hero-label">Swindon &amp; Wiltshire · Advice &amp; Compliance</p>
+  <h1 class="blog-hero-title">Waste law, property clearance<br>and what your contractor isn't telling you.</h1>
+  <p class="blog-hero-sub">Practical advice for property owners, landlords and estate agents across Swindon and Wiltshire. No jargon. No invented statistics. Just what you need to know.</p>
+</div>
+
+<div class="blog-index" id="blogIndexGrid">
+  <div class="blog-filter">
+    <button class="filter-btn active" onclick="filterPosts('all',this)">All</button>
+    <button class="filter-btn" onclick="filterPosts('risk',this)">Risk Review</button>
+    <button class="filter-btn" onclick="filterPosts('law',this)">Waste Law</button>
+    <button class="filter-btn" onclick="filterPosts('tips',this)">Tips</button>
+    <button class="filter-btn" onclick="filterPosts('job',this)">Job Stories</button>
+  </div>
+  <div class="blog-grid" id="blogGrid"></div>
+</div>
+
+<div id="postViews"></div>
+
+<footer>
+  <div style="display:flex;gap:24px;flex-wrap:wrap;">
+    <a href="index.html">Home</a>
+    <a href="index.html#services">Services</a>
+    <a href="area-guides.html">Area Guides</a>
+    <a href="index.html#agents">Estate Agents</a>
+  </div>
+  <div class="footer-copy">© 2026 All Clear Solutions · Swindon, Wiltshire · EA Registered Waste Carrier</div>
+</footer>
+
+<button onclick="document.getElementById('bookingModal')&&openQuote('');location.href='index.html#booking';" class="wa-sticky">Get a Price</button>
+
+<script>
+var posts=[
+  {
+    id:'uk-waste-duty-of-care',
+    tag:'risk',
+    tagLabel:'Swindon Property Risk Review',
+    tagClass:'tag-risk',
+    date:'May 2026',
+    title:"UK waste law and the duty of care: what every Swindon property owner needs to know",
+    excerpt:"Under the Environmental Protection Act 1990, legal responsibility for your waste stays with you until it reaches an authorised facility. Most property owners in Wiltshire are unaware of what that means in practice.",
+    body:`
+<p>The Environmental Protection Act 1990 established a principle that many property owners in Swindon and Wiltshire have never had reason to think about — until something goes wrong. That principle is the duty of care, and it means that your legal responsibility for waste you generate does not end when someone loads it onto a van.</p>
+
+<h2>The key principle: responsibility travels with the waste</h2>
+
+<p>Under Section 34 of the Environmental Protection Act 1990, anyone who produces, carries, keeps, treats or disposes of controlled waste has a duty of care. That duty requires you to ensure the waste is transferred only to an authorised person — a registered waste carrier — and that a Waste Transfer Note is completed and retained.</p>
+
+<p>Your liability as the waste producer does not end at the point of collection. It ends when the waste reaches an authorised disposal facility and a documented chain of custody exists to prove it.</p>
+
+<blockquote>The carrier disappears. The fly-tip is traced to your address. The enforcement action lands at your door.</blockquote>
+
+<h2>What the regulations require</h2>
+
+<p>For any transfer of controlled waste, you are legally required to:</p>
+
+<ul>
+<li>Use only a carrier registered with the Environment Agency</li>
+<li>Complete a Waste Transfer Note at the point of handover</li>
+<li>Retain that Waste Transfer Note for a minimum of two years</li>
+<li>Ensure the waste reaches an authorised disposal facility</li>
+</ul>
+
+<p>Failure to comply can result in an unlimited fine. The Environment Agency actively investigates fly-tipping incidents and traces waste back to its origin — your address, your skip, your clearance.</p>
+
+<h2>The informal operator problem in Swindon</h2>
+
+<p>Swindon and the surrounding area has a significant informal waste removal market — vans advertised on Facebook groups, cards through doors, word of mouth. Many are perfectly legitimate local operators. Some are not. Without documentation, you cannot demonstrate the difference — and in the event of an investigation, you are the one who needs to.</p>
+
+<p>The questions to ask any waste operator before they touch anything on your property:</p>
+
+<ul>
+<li>Are you registered with the Environment Agency as a waste carrier?</li>
+<li>Where does the waste go?</li>
+<li>Will I receive a Waste Transfer Note?</li>
+</ul>
+
+<p>If the answer to any of these is vague, that is your answer.</p>
+
+<h2>What ACS provides on every job</h2>
+
+<p>Every All Clear Solutions job — regardless of size — comes with a Waste Transfer Note confirming disposal to an authorised facility. That document is your legal protection. It closes your duty of care as the waste producer and provides the evidence you need if questions are ever raised.</p>
+
+<p>It is not an optional extra. It is standard on every job we do.</p>
+
+<div class="risk-review-sig">This has been a Swindon Property Risk Review — All Clear Solutions</div>
+`
+  },
+  {
+    id:'fly-tipping-legal-risk-uk',
+    tag:'law',
+    tagLabel:'Waste Law',
+    tagClass:'tag-law',
+    date:'April 2026',
+    title:"Fly-tipping in Wiltshire: who is legally responsible when the waste is yours",
+    excerpt:"An unregistered operator dumps your waste illegally. The Environment Agency traces it back to your address. Under UK law, this is your problem. Here is the legal position.",
+    body:`
+<p>Fly-tipping in and around Swindon — on rural lanes, on the edge of the Marlborough Downs, in lay-bys off the A419 — is a persistent problem. Mattresses, furniture, building rubble, garden waste, electrical items. And when the Environment Agency or Swindon Borough Council investigates, they are increasingly effective at tracing waste back to its origin.</p>
+
+<p>What most property owners do not understand is that the liability does not sit with whoever did the tipping. It sits with whoever generated the waste.</p>
+
+<h2>The legal position under UK law</h2>
+
+<p>The Environmental Protection Act 1990 and the Environmental Permitting Regulations 2016 establish clearly that waste producers have a duty of care that extends beyond the point of handover. In practical terms: if you pay someone to remove your waste and they fly-tip it, you may still face enforcement action if you cannot demonstrate that you used a registered carrier and obtained a Waste Transfer Note.</p>
+
+<p>An unregistered operator who takes your waste for a low price and dumps it on a track has not relieved you of liability. They have simply made themselves liable too — but they are harder to find than you are. Your property is registered. Your address is known. The waste, if it can be traced, leads back to you.</p>
+
+<h2>Penalties under current legislation</h2>
+
+<p>Fly-tipping offences under the Environmental Protection Act 1990 carry unlimited fines on conviction. Producers of waste who fail to comply with their duty of care — including failure to use a registered carrier or to obtain a Waste Transfer Note — face civil penalties.</p>
+
+<p>Swindon Borough Council and Wiltshire Council both have active fly-tipping investigation teams. They use CCTV, forensic waste analysis and registered property records to identify both the fly-tipper and the waste producer.</p>
+
+<h2>How to protect yourself</h2>
+
+<p>Use only an Environment Agency registered waste carrier. Obtain a Waste Transfer Note for every collection. Keep it for two years. That is your legal protection — the documented evidence that your waste was handed to an authorised operator and that you fulfilled your duty of care.</p>
+
+<p>ACS is a registered waste carrier. We provide Waste Transfer Notes on every job, as standard.</p>
+
+<div class="risk-review-sig">This has been a Swindon Property Risk Review — All Clear Solutions</div>
+`
+  },
+  {
+    id:'builder-waste-tips-uk',
+    tag:'tips',
+    tagLabel:'Practical Tips',
+    tagClass:'tag-tips',
+    date:'April 2026',
+    title:"What your builder won't tell you about waste — and why it matters in Wiltshire",
+    excerpt:"Mixed waste costs more to dispose of. Heavy bags split. Stacked rubble is dangerous. Here's what to insist on before the skip arrives on a Swindon renovation.",
+    body:`
+<p>If you are having work done on a property in Swindon or Wiltshire — a renovation, a bathroom refit, a loft conversion — the waste your builder generates is your problem too. Not just practically. Legally.</p>
+
+<p>Most builders are skilled at building. Waste management is, for many of them, an afterthought. These are the things worth knowing before work starts.</p>
+
+<h2>Don't mix waste streams</h2>
+
+<p>This is the single most important point. Mixed waste — tiles with timber with plasterboard with metal — is significantly more expensive to dispose of at an authorised facility than separated streams. A builder who mixes everything into one skip is either passing disposal costs onto you or cutting corners on where it ends up.</p>
+
+<p>Insist on separation from day one. Rubble and tiles together. Timber separately. Metal separately. It takes almost no extra effort during the job and reduces disposal costs — and it keeps you compliant with the Environmental Protection Act.</p>
+
+<h2>Bags, not loose piles</h2>
+
+<p>Loose rubble dumped in a pile is difficult to move efficiently and spreads dust and debris across surfaces. Good builders bag as they go — ideally into rigid builders' bags rather than light plastic sacks, which split under weight on a Swindon terraced staircase just as readily as anywhere else.</p>
+
+<h2>Separate your scrap metal</h2>
+
+<p>Old radiators, copper pipework, steel lintels, boiler parts, white goods — none of this should go into general waste. At an authorised facility, separated scrap metal has recovery value. Mixed into general waste, it adds cost and complicates disposal documentation.</p>
+
+<p>If your renovation is generating significant scrap metal, set it aside. ACS collects scrap metal separately and disposes of it correctly.</p>
+
+<h2>Ask for the Waste Transfer Note before they leave</h2>
+
+<p>Any registered carrier should provide a Waste Transfer Note for every collection. Ask for it before you pay the final invoice. You are legally required to retain it for two years. If your builder cannot or will not provide one, that tells you something important about where the waste actually went.</p>
+
+<p>ACS provides Waste Transfer Notes on every collection, without exception.</p>
+`
+  },
+  {
+    id:'free-clearance-vs-paid-uk',
+    tag:'tips',
+    tagLabel:'Practical Guide',
+    tagClass:'tag-tips',
+    date:'March 2026',
+    title:"Free house clearance vs paid waste management — what the difference actually means",
+    excerpt:"Some operators clear your property for free by reselling the contents. ACS does not. Here is why that distinction matters for compliance, documentation and peace of mind.",
+    body:`
+<p>Across Swindon and Wiltshire, there are operators who will clear your property for free — or at a significantly reduced cost — by reselling the contents. Furniture, appliances, anything with resale value. The clearance is subsidised by what they can sell.</p>
+
+<p>This is a legitimate model. For some clients in some situations, it works well. But it is not what ACS does, and it is worth understanding why the distinction matters before you decide which service is right for you.</p>
+
+<h2>What a resale-based clearance actually involves</h2>
+
+<p>A free or low-cost clearance operator needs to assess what they can sell before they can tell you what — if anything — the job will cost. That assessment depends entirely on the contents. If the property contains modern furniture and working appliances, they can offset their costs against resale. If it contains older furniture, broken items, building waste and things nobody wants to buy, the economics change entirely — and suddenly the job is not free.</p>
+
+<p>The model also means the operator's priority is identifying what is saleable, not what needs disposing of correctly. The documentation is often informal, because their disposal route is less formal — items go to a market, a second-hand shop or a warehouse, and what cannot be sold may not have a verified disposal trail.</p>
+
+<h2>What ACS does instead</h2>
+
+<p>ACS is a waste management company. We charge a fair price based on volume, access and the type of material involved. We do not assess contents for resale value. We are not selective about what we take.</p>
+
+<p>Everything we collect goes to an authorised disposal facility. Everything is documented. You receive a Waste Transfer Note confirming disposal. That document closes your legal duty of care as the waste producer under the Environmental Protection Act 1990.</p>
+
+<h2>Our advice on good furniture and items worth rehoming</h2>
+
+<p>If you have modern, good-condition furniture or appliances, we would genuinely suggest rehoming them before we arrive. Post on Facebook Marketplace. List on Freecycle. Contact a local charity shop to see if they collect.</p>
+
+<p>Once items of value have found a new home, we collect and dispose of what remains — properly, documented, done. This is not us turning away business. It is us being straightforward about what we do well.</p>
+
+<h2>When a paid clearance is the right choice</h2>
+
+<p>When you need documentation. When you need a guaranteed date. When the property needs to be clear for a sale, an estate handover, or a solicitor's deadline. When the contents are genuinely waste. When you are managing from a distance and cannot assess what is saleable. When compliance matters more than cost.</p>
+
+<p>That is where ACS operates.</p>
+`
+  },
+  {
+    id:'swindon-house-clearance-story',
+    tag:'job',
+    tagLabel:'Job Story',
+    tagClass:'tag-job',
+    date:'March 2026',
+    title:"Three-bedroom house clearance, Old Town Swindon: what a full day looks like",
+    excerpt:"An estate clearance on a Victorian terrace in Old Town. Three bedrooms, a garage, twenty years of accumulated contents. Here is how the day went.",
+    body:`
+<p>The instruction came from a solicitor managing a probate estate. A three-bedroom Victorian terraced house in Old Town Swindon, empty for several months, needed to be cleared before the sale could complete. The contents had accumulated over the best part of two decades — furniture throughout, a kitchen full of appliances, a back bedroom used as storage, and a garage that had not been opened in years.</p>
+
+<p>We quoted based on photographs sent by the solicitor. The size of the property, the volume of contents, the access — a terraced house with a narrow hallway and no parking directly outside — meant we needed to plan the logistics carefully before arriving.</p>
+
+<h2>On the day</h2>
+
+<p>We arrived at 8am. Key access had been arranged through the solicitor. The property was as described — every room furnished, the kitchen intact down to the crockery, and a back bedroom stacked floor to ceiling with boxes that turned out to contain, among other things, a significant quantity of old tools, several decades of paperwork, and items the family had identified as potentially worth keeping.</p>
+
+<p>We photographed the property on arrival and flagged the items the family had mentioned before touching anything. We worked methodically room by room — metal separated from general waste, electrical items set aside for WEEE disposal, the garage cleared last.</p>
+
+<h2>Documentation</h2>
+
+<p>By mid-afternoon the property was clear. The solicitor received a Waste Transfer Note the following morning confirming disposal to an authorised facility. That document went into the sale file. The completion was not delayed.</p>
+
+<p>That is what a properly managed clearance looks like. The property is clear, the paperwork is in order, and the estate proceeds without an unexpected complication.</p>
+`
+  },
+  {
+    id:'landlord-clearance-guide',
+    tag:'tips',
+    tagLabel:'Practical Guide',
+    tagClass:'tag-tips',
+    date:'February 2026',
+    title:"Managing a tenant clearance in Swindon: a practical guide for landlords",
+    excerpt:"Your tenant has left. There is a van-load of belongings behind. The property needs to be ready for the next tenant in five days. Here is how to handle it correctly.",
+    body:`
+<p>This is one of the most common calls we receive. A tenant has vacated a property in Swindon — or Highworth, or Wroughton, or anywhere across the borough — and left a quantity of belongings behind. The landlord needs the property clear and ready to let again within days. And they need to do it correctly.</p>
+
+<h2>The legal position on tenant-left belongings</h2>
+
+<p>Before removing any items a tenant has left, you need to satisfy yourself that the tenancy has formally ended and that you have made reasonable attempts to contact the tenant and give them the opportunity to collect their belongings. The Torts (Interference with Goods) Act 1977 governs the disposal of goods left on premises — getting this wrong exposes you to claims from the tenant.</p>
+
+<p>This is not a reason to delay indefinitely. It is a reason to follow the correct process — a written notice to the tenant's last known address, a reasonable period to respond, and then the clearance. Your letting agent can advise on the specific steps for your situation.</p>
+
+<h2>Why documentation matters here</h2>
+
+<p>Once you have satisfied the legal requirements to proceed, the clearance itself needs to be handled correctly. The items left by a tenant are still waste in the legal sense — they require disposal by a registered carrier with a Waste Transfer Note issued. A landlord who simply books an unregistered van is exposed to the same duty of care liability as any other waste producer.</p>
+
+<h2>How ACS works with landlords</h2>
+
+<p>We work regularly with landlords and letting agents across Swindon on end-of-tenancy clearances. We understand the timescales — properties need to turn around quickly. We provide Waste Transfer Notes on every job. We can work with key arrangements when you cannot be on site. And we photograph the property before and after.</p>
+
+<p>If you manage multiple properties and need a reliable clearance partner for your Swindon portfolio, get in touch to discuss a working arrangement.</p>
+`
+  },
+  {
+    id:'weee-disposal-swindon',
+    tag:'law',
+    tagLabel:'Waste Law',
+    tagClass:'tag-law',
+    date:'January 2026',
+    title:"WEEE regulations and your property clearance: what you cannot put in a skip",
+    excerpt:"Fridges, TVs, washing machines, microwaves — none of these can go in a standard skip. The UK WEEE Regulations 2013 require separate handling. Here is what that means for a Swindon clearance.",
+    body:`
+<p>The UK Waste Electrical and Electronic Equipment (WEEE) Regulations 2013 require that electrical and electronic waste is separated from general waste and disposed of through authorised channels. This applies to domestic clearances just as much as to commercial ones — and it is one of the most commonly misunderstood aspects of UK waste law for property owners organising a clearance.</p>
+
+<h2>What counts as WEEE</h2>
+
+<p>The scope is broader than most people realise. WEEE includes:</p>
+
+<ul>
+<li>Large appliances — fridges, freezers, washing machines, dishwashers, electric cookers</li>
+<li>Small appliances — microwaves, toasters, kettles, vacuum cleaners, irons</li>
+<li>IT and telecoms equipment — computers, laptops, phones, printers</li>
+<li>Consumer electronics — TVs, radios, hi-fi equipment</li>
+<li>Lighting equipment — fluorescent tubes, energy-saving bulbs</li>
+<li>Power tools</li>
+</ul>
+
+<p>None of these can go into a general skip. None of them can be fly-tipped. They must go to an authorised WEEE treatment facility.</p>
+
+<h2>The practical problem with house clearances</h2>
+
+<p>A standard house clearance in Swindon typically contains multiple WEEE items — at minimum a fridge and a washing machine, usually a television, often a computer and a collection of smaller appliances. If you are using a skip, these items need to be separated before the skip arrives and handled through a different route.</p>
+
+<p>If you are using ACS, we handle it as part of the same job. We separate WEEE items on site and route them to a registered WEEE treatment facility. The Waste Transfer Note we provide covers all waste streams including WEEE.</p>
+
+<h2>The fridge problem specifically</h2>
+
+<p>Refrigerators and freezers contain refrigerant gases that are controlled under separate regulations. They cannot go to a standard recycling centre without prior degassing. An operator who accepts a fridge and throws it in a general skip — or worse, dumps it — is creating a specific environmental offence beyond the standard WEEE breach.</p>
+
+<p>Always confirm with any clearance operator how they handle refrigerants before the job.</p>
+`
+  }
+];
+
+function renderGrid(filter){
+  var grid=document.getElementById('blogGrid');
+  grid.innerHTML='';
+  var filtered=filter==='all'?posts:posts.filter(function(p){return p.tag===filter;});
+  filtered.forEach(function(p){
+    var card=document.createElement('div');
+    card.className='blog-card';
+    card.setAttribute('data-tag',p.tag);
+    card.innerHTML=
+      '<div class="blog-card-tag '+p.tagClass+'">'+p.tagLabel+'</div>'+
+      '<div class="blog-card-body">'+
+        '<div class="blog-card-title">'+p.title+'</div>'+
+        '<div class="blog-card-excerpt">'+p.excerpt+'</div>'+
+        '<div style="display:flex;justify-content:space-between;align-items:center;">'+
+          '<div class="blog-card-meta">'+p.date+'</div>'+
+          '<div class="blog-card-read">Read →</div>'+
+        '</div>'+
+      '</div>';
+    card.addEventListener('click',function(){openPost(p.id);});
+    grid.appendChild(card);
+  });
+}
+
+function filterPosts(tag,btn){
+  document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
+  btn.classList.add('active');
+  renderGrid(tag);
+}
+
+function renderPosts(){
+  var container=document.getElementById('postViews');
+  posts.forEach(function(p){
+    var div=document.createElement('div');
+    div.className='blog-post';
+    div.id='post-'+p.id;
+    div.innerHTML=
+      '<button class="post-back" onclick="closePost()">← Back to all posts</button>'+
+      '<div class="post-tag '+p.tagClass+'">'+p.tagLabel+'</div>'+
+      '<h1 class="post-title">'+p.title+'</h1>'+
+      '<div class="post-meta">All Clear Solutions · Swindon, Wiltshire · '+p.date+'</div>'+
+      '<div class="post-body">'+p.body+'</div>'+
+      '<div class="post-cta">'+
+        '<div class="post-cta-text">Need a clearance in Swindon or Wiltshire?</div>'+
+        '<button class="post-cta-btn" onclick="window.location.href=\'index.html#booking\'">Get a Price</button>'+
+      '</div>';
+    container.appendChild(div);
+  });
+}
+
+function openPost(id){
+  document.getElementById('blogIndex').style.display='none';
+  document.getElementById('blogIndexGrid').style.display='none';
+  document.querySelectorAll('.blog-post').forEach(function(p){p.classList.remove('active');});
+  document.getElementById('post-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  history.pushState(null,'','#'+id);
+}
+
+function closePost(){
+  document.querySelectorAll('.blog-post').forEach(function(p){p.classList.remove('active');});
+  document.getElementById('blogIndex').style.display='';
+  document.getElementById('blogIndexGrid').style.display='';
+  window.scrollTo({top:0,behavior:'smooth'});
+  history.pushState(null,'','#');
+}
+
+renderGrid('all');
+renderPosts();
+
+if(window.location.hash){
+  var id=window.location.hash.replace('#','');
+  if(document.getElementById('post-'+id))openPost(id);
+}
+</script>
+</body>
+</html>
